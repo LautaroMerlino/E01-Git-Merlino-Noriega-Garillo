@@ -5,17 +5,17 @@ void iguales();
 
 int main(){
     float a, b;
-    printf ("Ingrese dos numeros\n a:");
-    scanf("%f\n", &a);
-    printf("b:");
-    scanf("%f\n", &b);
-    if( a < b ){
-        segundo();
+    printf ("Ingrese dos numeros\n a: ");
+    scanf("%f", &a);
+    printf("b: ");
+    scanf("%f", &b);
+    if( a < b ){                
+        segundo(a, b);                  //Sí esto es verdadero
     }
-    if( b < a){
-        primero();
+    else if( b < a){
+        primero(a, b);                  //Esto no se ejecuta
     }
-    if( b == a){
+    else{
         iguales();
     }
     return 0;
