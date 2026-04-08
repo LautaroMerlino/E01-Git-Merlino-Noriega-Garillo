@@ -1,22 +1,19 @@
-#include <stdio.h>
+
 void primero();
 void segundo();
 void iguales();
 
 int main(){
-    float a, b;
-    printf ("Ingrese dos numeros\n a: ");
-    scanf("%f", &a);
-    printf("b: ");
-    scanf("%f", &b);
-    if( a < b ){                
-        segundo(a, b);                  //Sí esto es verdadero
-    }
-    else if( b < a){
-        primero(a, b);                  //Esto no se ejecuta
-    }
-    else{
-        iguales();
-    }
+
     return 0;
 }
+
+void primero() {
+    printf("el primer numero es mayor\n");   // el numero &a es mayor 
+    }
+void segundo() {
+    printf("el segundo numero es mayor\n");  // el numero &b es mayor
+    }
+    void iguales() {
+    printf("los numeros son iguales\n");
+    }
