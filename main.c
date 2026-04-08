@@ -4,10 +4,5 @@ void segundo();
 void iguales();
 
 int main(){
-    int a, b;
-    printf("Ingresar primer numero");
-    scanf("%d", &a);
-    printf("Ingresar segundo numero");
-    scanf("%d", &b);
     return 0;
 }
