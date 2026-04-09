@@ -6,7 +6,7 @@ void iguales();
 
 int main(){
     int a, b;
-    printf("Ingresar primer numero");
+    printf("Vence el lol\n");
     scanf("%d", &a);
     printf("Ingresar segundo numero");
     scanf("%d", &b);
