@@ -23,7 +23,7 @@ int main(){
 }
 
 void primero() {
-    printf("el primer numero es mayor\n");
+    printf("Dev-1: el primero gana\n");
 }
 
 void segundo() {
